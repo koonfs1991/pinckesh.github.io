@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinckesh — لمسة أناقة</title>
+  <meta name="description" content="Pinckesh - متجر الأظافر والمنتجات النسائية. أطلبي الآن لأظافر فاخرة بتصاميم عصرية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#f8c6d1;--dark:#2b2b2b;--cream:#fff7f9;--accent:#d98ea0}
+    *{box-sizing:border-box}
+    body{font-family:'Cairo',sans-serif;margin:0;background:var(--cream);color:var(--dark);}
+    header{background:linear-gradient(90deg,var(--pink),#fff);padding:20px 18px;display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:46px;height:46px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    .logo h1{margin:0;font-size:20px}
+    nav a{margin-left:14px;text-decoration:none;color:var(--dark);font-weight:600}
+    .hero{padding:36px 18px;display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center}
+    .hero .txt h2{font-size:28px;margin:0 0 10px}
+    .hero .txt p{margin:0 0 18px;opacity:0.9}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .card{background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.06);padding:12px}
+    .products{padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .product{background:#fff;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+    .product img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+    .product h3{margin:0;font-size:16px}
+    .price{color:var(--accent);font-weight:700}
+    footer{padding:20px;background:#fff;margin-top:20px;border-top:1px solid #f0dfe2}
+    .footer-grid{display:flex;justify-content:space-between;gap:20px}
+    .social a{text-decoration:none;margin-left:8px}
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.products{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:520px){.products{grid-template-columns:1fr}.logo h1{font-size:18px}.hero .txt h2{font-size:22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="mark">P</div>
+      <div>
+        <h1>Pinckesh</h1>
+        <div style="font-size:12px;opacity:0.8">لمسة أناقة</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="txt">
+      <h2>أطلقي جمالك مع أظافر Pinckesh الفاخرة</h2>
+      <p>تصاميم عصرية، جودة عالية، وتجربة توصيل مريحة حتى بابك. اكتشفي تشكيلتنا واختر لمستك الخاصة.</p>
+      <a class="btn" href="#products">تسوقي الآن</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/420x300?text=Pinckesh+Nails" alt="Pinckesh nails" style="width:100%;border-radius:10px;display:block;margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div style="font-weight:700">عرض مميز</div>
+          <div style="opacity:0.8;font-size:13px">باقة اللمسة الوردية</div>
+        </div>
+        <div style="text-align:center">
+          <div style="font-size:18px;color:var(--accent);font-weight:800">خصم 20%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="products" class="products">
+      <!-- sample products -->
+      <article class="product">
+        <img src="https://via.placeholder.com/400x300?text=Design+1" alt="Design 1">
+        <h3>أظافر روزي كلاسيك</h3>
+        <div class="price">45 ر.س</div>
+        <a class="btn" href="#">أضيفي للسلة</a>
+      </article>
+      <article class="product">
+        <img src="https://via.placeholder.com/400x300?text=Design+2" alt="Design 2">
+        <h3>فرنش شيمر ناعم</h3>
+        <div class="price">55 ر.س</div>
+        <a class="btn" href="#">أضيفي للسلة</a>
+      </article>
+      <article class="product">
+        <img src="https://via.placeholder.com/400x300?text=Design+3" alt="Design 3">
+        <h3>زهرة الأناقة</h3>
+        <div class="price">60 ر.س</div>
+        <a class="btn" href="#">أضيفي للسلة</a>
+      </article>
+    </section>
+
+    <section id="about" style="padding:18px">
+      <div style="max-width:980px;margin:0 auto;background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+        <h2 style="margin-top:0">من نحن</h2>
+        <p>Pinckesh متجر متخصص في الأظافر والمنتجات النسائية؛ نهدف لتقديم منتجات مختارة بعناية مع تغليف راقٍ وخدمة سريعة.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="padding:18px">
+      <div style="max-width:980px;margin:0 auto;display:flex;gap:20px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px;background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+          <h3>تواصل معنا</h3>
+          <p>واتساب: <a href="tel:+966XXXXXXXXX">+966 XXXXXXXX</a></p>
+          <p>انستقرام: <a href="#">@Pinckesh</a></p>
+        </div>
+        <div style="flex:1;min-width:260px;background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)">
+          <h3>ساعات العمل</h3>
+          <p>10:00 ص - 10:00 م (كل أيام الأسبوع)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>© <strong>Pinckesh</strong> — جميع الحقوق محفوظة</div>
+      <div class="social">تابعينا: <a href="#">انستقرام</a> <a href="#">سناب</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // small script: smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const t=document.querySelector(this.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth'});
+      })
+    });
+  </script>
+</body>
+</html>
